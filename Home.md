@@ -1,7 +1,8 @@
 Welcome to COLTech9059's 2025Competition-Swerve wiki!
 This will be a home for all our active branch information, roadmap, and general documentation for the season.
 
-**Resources**
+**Resources:**
+
 [COLTech Website](https://www.coltech9059.org/)
 [COLTech Github](https://github.com/COLTech9059)
 
