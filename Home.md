@@ -36,24 +36,41 @@ PathPlanner Teleop Functional by ???: _TBD_
 
 New Subsystems:
 _elevator_: A motor driven elevator mechanism that contains the additional systems required to manipulate game pieces
+
       -Elevator - Contains the highest level, abstracted methods that the rest of the program uses
+
       -ElevatorIO - Class architecture meant to be overridden by the hardware classes
+
       -ElevatorIOSpark - Contains method overrides for the IO class, and uses a SparkMax motor controller 
 
+
 _cage_: A simple motor driven mechanism to lift the robot off the deep cage
+
       -Cage - Contains the highest level, abstracted methods that the rest of the program uses
+
       -CageIO - This file has not been made yet
+
       -CageIOSpark - This file has not been made yet
 
+
 _leds_: A basic LED interface subsystem that uses the REV Blinkin to control a 5V LED strip
+
       -LEDs - Contains the highest level, abstracted methods that the rest of the program uses
+
       -LEDsIO - Class architecture meant to be overridden by the hardware classes
+
       -LEDsIOBlinkin - Contains method overrides for the IO class, and uses a Spark motor controller to represent the Blinkin
 
 
+
 Tasks In Progress: 
+
 Robot Frame Reconstruction - The frame is being reconstructed to a new size, and the swerve modules are being cleaned & reassembled
+
 Basic Swerve Testing - We are currently testing basic swerve functionality, data logging, and calculation of PID gains
+
 LED Testing - The LED strips and Blinkin LED driver are being tested without the program, though we plan to incorporate it later
+
 CAD Modeling - The CAD model of the robot is being actively worked on, and will be approaching completion soon
+
 Elevator Prototype Construction - A functional prototype of the elevator mechanism is being constructed
