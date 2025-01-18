@@ -18,11 +18,17 @@ _cage-training_ - This is a temporary branch designed for training our newer pro
 **Roadmap**
 
 Functional Swerve by 1/28/25: _Completed_
+
 LED Testing from 1/11/25 - ???: _TBD_
+
 LEDs Functional by ???: _TBD_
+
 Elevator Functional by ???: _TBD_
+
 PathPlanner Autonomous Functional by 1/25/25: _Incomplete_
+
 PathPlanner Teleop Testing by ???: _TBD_
+
 PathPlanner Teleop Functional by ???: _TBD_
 
 
