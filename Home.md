@@ -35,6 +35,7 @@ PathPlanner Teleop Functional by ???: _TBD_
 **General Documentation**
 
 New Subsystems:
+
 _elevator_: A motor driven elevator mechanism that contains the additional systems required to manipulate game pieces
 
       -Elevator - Contains the highest level, abstracted methods that the rest of the program uses
