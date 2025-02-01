@@ -15,10 +15,14 @@ _dev_ - This is the branch we use for adding and testing new code, and all chang
 
 _cage-training_ - This is a temporary branch designed for training our newer programmers on a simple subsystem. A detailed description of the criteria, constraints, and other necessary information has been written in the subsystem file for guidance. Changes will only be pushed to this branch once a more experienced programmer has reviewed them to make sure the new team members are learning smoothly.
 
+_backup-coral_ - This is the branch housing our backup manipulator code, just in case something goes wrong with the elevator. This branch will likely not be merged into main at any point, as it is intended to be a last resort if things go awry.
+
 
 **Roadmap**
 
 Functional Swerve by 1/28/25: _Completed_
+
+Swerve Tested & Optimized by 2/1/2025: _Incomplete_
 
 LED Testing from 1/11/25 - ???: _TBD_
 
