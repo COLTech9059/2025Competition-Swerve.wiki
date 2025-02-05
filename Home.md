@@ -22,7 +22,7 @@ _backup-coral_ - This is the branch housing our backup manipulator code, just in
 
 Functional Swerve by 1/28/25: _Completed_
 
-Swerve Tested & Optimized by 2/1/2025: _Incomplete_
+Swerve Tested & Optimized by 2/1/2025: _Completed 2/3/35_
 
 LED Testing from 1/11/25 - ???: _TBD_
 
@@ -30,7 +30,9 @@ LEDs Functional by ???: _TBD_
 
 Elevator Functional by ???: _TBD_
 
-PathPlanner Autonomous Functional by 1/25/25: _Incomplete_
+PathPlanner Autonomous Testing by 2/3/25: _Began 2/5/2025_
+
+PathPlanner Autonomous Functional by 2/15/25: _Incomplete_
 
 PathPlanner Teleop Testing by ???: _TBD_
 
@@ -71,9 +73,9 @@ _leds_: A basic LED interface subsystem that uses the REV Blinkin to control a 5
 
 Tasks In Progress: 
 
-Robot Frame Reconstruction - The frame is being reconstructed to a new size, and the swerve modules are being cleaned & reassembled
+Robot Frame Reconstruction - The frame is being reconstructed to a new size, and the swerve modules are being cleaned & reassembled (Completed)
 
-Basic Swerve Testing - We are currently testing basic swerve functionality, data logging, and calculation of PID gains
+Basic Swerve Testing - We are currently testing basic swerve functionality, data logging, and calculation of PID gains (Completed)
 
 LED Testing - The LED strips and Blinkin LED driver are being tested without the program, though we plan to incorporate it later
 
