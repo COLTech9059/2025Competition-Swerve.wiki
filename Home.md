@@ -15,6 +15,8 @@ _dev_ - This is the branch we use for adding and testing new code, and all chang
 
 _cage-training_ - This is a temporary branch designed for training our newer programmers on a simple subsystem. A detailed description of the criteria, constraints, and other necessary information has been written in the subsystem file for guidance. Changes will only be pushed to this branch once a more experienced programmer has reviewed them to make sure the new team members are learning smoothly.
 
+_elevator-testbed_ - This branch contains our experimental code for the rack & pinion elevator. This branch may or may not be pushed to dev, as we have not finished our elevator yet, and haven't had an opportunity to test.
+
 _backup-coral_ - This is the branch housing our backup manipulator code, just in case something goes wrong with the elevator. This branch will likely not be merged into main at any point, as it is intended to be a last resort if things go awry.
 
 
