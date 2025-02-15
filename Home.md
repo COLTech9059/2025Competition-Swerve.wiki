@@ -30,9 +30,9 @@ LEDs Functional by ???: _TBD_
 
 Elevator Functional by ???: _TBD_
 
-PathPlanner Autonomous Testing by 2/3/25: _Began 2/5/2025_
+PathPlanner Autonomous Testing by 2/3/25: _Began 2/5/2025_ , Finished 2/15/25
 
-PathPlanner Autonomous Functional by 2/15/25: _Incomplete_
+PathPlanner Autonomous Functional by 2/15/25: Completed 2/15/25
 
 PathPlanner Teleop Testing by ???: _TBD_
 
