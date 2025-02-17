@@ -53,16 +53,18 @@ _elevator_: A motor driven elevator mechanism that contains the additional syste
 
       -ElevatorIO - Class architecture meant to be overridden by the hardware classes
 
-      -ElevatorIOSpark - Contains method overrides for the IO class, and uses a SparkMax motor controller 
+      -ElevatorIOSpark - Contains method overrides for the IO class, and uses SparkMax motor controllers
+      
+      -ElevatorIOSparkTest - A secondary hardware file exclusive to _elevator-testbed_ which is used for testing the elevator prototype
 
 
 _cage_: A simple motor driven mechanism to lift the robot off the deep cage
 
       -Cage - Contains the highest level, abstracted methods that the rest of the program uses
 
-      -CageIO - This file has not been made yet
+      -CageIO - Class architecture meant to be overriden by the hardware classes
 
-      -CageIOSpark - This file has not been made yet
+      -CageIOSpark - Contains method overrides for the IO class, and interfaces with a SparkMax motor controller
 
 
 _leds_: A basic LED interface subsystem that uses the REV Blinkin to control a 5V LED strip
