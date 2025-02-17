@@ -19,6 +19,8 @@ _elevator-testbed_ - This branch contains our experimental code for the rack & p
 
 _backup-coral_ - This is the branch housing our backup manipulator code, just in case something goes wrong with the elevator. This branch will likely not be merged into main at any point, as it is intended to be a last resort if things go awry.
 
+_LED-test_ - This branch is used for testing any new LED features, and changes will be merged into dev once they have been tested.
+
 
 **Roadmap**
 
@@ -26,19 +28,19 @@ Functional Swerve by 1/28/25: _Completed_
 
 Swerve Tested & Optimized by 2/1/2025: _Completed 2/3/35_
 
-LED Testing from 1/11/25 - ???: _TBD_
+LED Testing from 1/11/25 - Ongoing: _Began 2/17/25_ 
 
-LEDs Functional by ???: _TBD_
+LEDs Functional by 2/19/25: _Completed 2/17/25_
 
-Elevator Functional by ???: _TBD_
+Elevator Functional by 2/22/25: _Incomplete_
 
 PathPlanner Autonomous Testing by 2/3/25: _Began 2/5/2025_ , Finished 2/15/25
 
 PathPlanner Autonomous Functional by 2/15/25: Completed 2/15/25
 
-PathPlanner Teleop Testing by ???: _TBD_
+PathPlanner Teleop Testing by 3/1/25: _Incomplete_
 
-PathPlanner Teleop Functional by ???: _TBD_
+PathPlanner Teleop Functional by 3/5/25: _Incomplete_
 
 
 **General Documentation**
@@ -65,6 +67,8 @@ _cage_: A simple motor driven mechanism to lift the robot off the deep cage
 
 _leds_: A basic LED interface subsystem that uses the REV Blinkin to control a 5V LED strip
 
+      -LEDRoutine - A custom object class designed to string together a custom sequence of Blinkin patterns
+
       -LEDs - Contains the highest level, abstracted methods that the rest of the program uses
 
       -LEDsIO - Class architecture meant to be overridden by the hardware classes
@@ -75,12 +79,29 @@ _leds_: A basic LED interface subsystem that uses the REV Blinkin to control a 5
 
 Tasks In Progress: 
 
-Robot Frame Reconstruction - The frame is being reconstructed to a new size, and the swerve modules are being cleaned & reassembled (Completed)
+Robot Frame Reconstruction - The frame is being reconstructed to a new size, and the swerve modules are being cleaned & reassembled
 
-Basic Swerve Testing - We are currently testing basic swerve functionality, data logging, and calculation of PID gains (Completed)
+COMPLETE
 
-LED Testing - The LED strips and Blinkin LED driver are being tested without the program, though we plan to incorporate it later
+**Basic Swerve Testing** - We are currently testing basic swerve functionality, data logging, and calculation of PID gains
 
-CAD Modeling - The CAD model of the robot is being actively worked on, and will be approaching completion soon
+UPDATE 2/10/25: Teleop swerve is fully functional and tested on the basic frame, so auto is next
 
-Elevator Prototype Construction - A functional prototype of the elevator mechanism is being constructed
+UPDATE 2/15/25: Autonomous swerve has been tested and is now fully functional
+
+COMPLETE
+
+
+**LED Testing** - The LED strips and Blinkin LED driver are being tested without the program, though we plan to incorporate it later
+
+UPDATE 2/17/25: The LEDs are fully functional, and their code has been cleaned up a bit
+
+
+**CAD Modeling** - The CAD model of the robot is being actively worked on, and will be approaching completion soon
+
+UPDATE 2/15/25: CAD model is basically complete, and construction of the final robot has begun.
+
+
+**Elevator Prototype Construction** - A functional prototype of the elevator mechanism is being constructed
+
+UPDATE 2/17/25: The prototype is functional, though tweaks are still being made
