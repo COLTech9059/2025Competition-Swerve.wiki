@@ -79,7 +79,7 @@ _leds_: A basic LED interface subsystem that uses the REV Blinkin to control a 5
 
 Tasks In Progress: 
 
-Robot Frame Reconstruction - The frame is being reconstructed to a new size, and the swerve modules are being cleaned & reassembled
+**Robot Frame Reconstruction** - The frame is being reconstructed to a new size, and the swerve modules are being cleaned & reassembled
 
 COMPLETE
 
@@ -99,9 +99,11 @@ UPDATE 2/17/25: The LEDs are fully functional, and their code has been cleaned u
 
 **CAD Modeling** - The CAD model of the robot is being actively worked on, and will be approaching completion soon
 
-UPDATE 2/15/25: CAD model is basically complete, and construction of the final robot has begun.
+UPDATE 2/15/25: CAD model is basically complete, and construction of the final robot has begun
 
 
 **Elevator Prototype Construction** - A functional prototype of the elevator mechanism is being constructed
 
 UPDATE 2/17/25: The prototype is functional, though tweaks are still being made
+
+**Final Robot Construction** - The final version of the robot, as designed in the CAD model, is being constructed
