@@ -85,6 +85,7 @@ Tasks In Progress:
 
 COMPLETE
 
+
 **Basic Swerve Testing** - We are currently testing basic swerve functionality, data logging, and calculation of PID gains
 
 UPDATE 2/10/25: Teleop swerve is fully functional and tested on the basic frame, so auto is next
@@ -102,6 +103,10 @@ UPDATE 2/17/25: The LEDs are fully functional, and their code has been cleaned u
 **CAD Modeling** - The CAD model of the robot is being actively worked on, and will be approaching completion soon
 
 UPDATE 2/15/25: CAD model is basically complete, and construction of the final robot has begun
+
+UPDATE 3/1/25: The CAD was finished recently
+
+COMPLETE 
 
 
 **Elevator Prototype Construction** - A functional prototype of the elevator mechanism is being constructed
