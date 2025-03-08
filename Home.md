@@ -19,7 +19,7 @@ _elevator-testbed_ - This branch contains our experimental code for the rack & p
 
 _backup-coral_ - This is the branch housing our backup manipulator code, just in case something goes wrong with the elevator. This branch will likely not be merged into main at any point, as it is intended to be a last resort if things go awry.
 
-_LED-test_ - This branch is used for testing any new LED features, and changes will be merged into dev once they have been tested.
+_LED-test (deleted)_ - This branch is used for testing any new LED features, and changes will be merged into dev once they have been tested.
 
 _main-testing_ - This branch is used for testing the main branch without directly pushing to it, as that would bypass our protection ruleset.
 
