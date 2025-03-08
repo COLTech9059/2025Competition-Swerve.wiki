@@ -21,6 +21,8 @@ _backup-coral_ - This is the branch housing our backup manipulator code, just in
 
 _LED-test_ - This branch is used for testing any new LED features, and changes will be merged into dev once they have been tested.
 
+_main-testing_ - This branch is used for testing the main branch without directly pushing to it, as that would bypass our protection ruleset.
+
 
 **Roadmap**
 
